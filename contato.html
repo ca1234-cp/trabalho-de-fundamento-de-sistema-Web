@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato • Cassio Campos</title>
+  <meta name="description" content="Formulário de contato (apenas visual).">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<!-- HEADER fixo com navegação presente em todas as páginas -->
+<header class="header">
+  <div class="container topbar">
+    <a class="brand" href="index.html" aria-label="Ir para a página inicial">
+      <img src="assets/favicon.svg" alt="Logo">
+      <span>Portfólio • Cassio Campos</span>
+    </a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="sobre.html">Sobre mim</a>
+      <a href="formacao.html">Formação</a>
+      <a href="portfolio.html">Portfólio</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container section">
+    <article class="card">
+      <h1 class="h1">Contato</h1>
+      <!-- Comentário: Formulário somente visual; ajuste o 'action' se quiser integrar no futuro -->
+      <form class="form" action="#" method="post" aria-label="Formulário de contato">
+        <div>
+          <label class="label" for="nome">Nome</label>
+          <input class="input" type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+        </div>
+        <div>
+          <label class="label" for="email">E-mail</label>
+          <input class="input" type="email" id="email" name="email" placeholder="seu@email.com" required>
+        </div>
+        <div>
+          <label class="label" for="mensagem">Mensagem</label>
+          <textarea class="textarea" id="mensagem" name="mensagem" placeholder="Escreva sua mensagem..." required></textarea>
+        </div>
+        <button class="button" type="submit" aria-disabled="true" title="Demonstração visual">Enviar (demo)</button>
+        <p class="p-muted">*Este formulário é apenas demonstração visual (sem back-end ativo).</p>
+      </form>
+    </article>
+  </main>
+  
+<!-- Rodapé padrão -->
+<footer class="footer">
+  <div class="container">
+    <p>© <span id="year">2025</span> Cassio Campos — Todos os direitos reservados.</p>
+    <p>Site desenvolvido com HTML5 + CSS puro. Hospedado no seu domínio com nome próprio (ex.: cassiocampos.netlify.app).</p>
+  </div>
+</footer>
+
+</body>
+</html>
